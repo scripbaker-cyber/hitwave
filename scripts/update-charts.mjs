@@ -48,7 +48,13 @@ function clean(v) {
   return { id: v.id, t: title, a: artist, f: film, views: +v.statistics?.viewCount || 0, pub: v.snippet.publishedAt };
 }
 const secs = iso => { const m = /PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/.exec(iso || "") || []; return (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0); };
-const playable = v => v.status?.embeddable !== false && secs(v.contentDetails?.duration) >= 90 && secs(v.contentDetails?.duration) <= 600 && !/jukebox|non ?stop|mashup|back to back|all songs|playlist/i.test(v.snippet.title);
+const NOT_SONGS = /jukebox|non ?stop|mashup|back to back|all songs|playlist|\bteaser\b|\btrailer\b|\bpromo\b|\bglimpse\b|\binterview\b|\bshorts?\b|\bad\b|advert/i;
+const NOT_LABELS = /^(spotify|jiosaavn|gaana|amazon|apple music|wynk|youtube music|hungama)/i;
+const playable = v => v.status?.embeddable !== false && secs(v.contentDetails?.duration) >= 90 && secs(v.contentDetails?.duration) <= 600
+  && !NOT_SONGS.test(v.snippet.title) && !NOT_LABELS.test(v.snippet.channelTitle);
+// regional songs must have real traction, so random uploads don't make the chart
+const MIN_VIEWS = 50000;
+const BHOJPURI = /bhojpuri|shilpi raj|khesari|pawan singh|neelkamal|bhojpuriya/i;
 // how fast it's growing: views per day since release
 const velocity = v => (+v.statistics?.viewCount || 0) / Math.max(1, (Date.now() - Date.parse(v.snippet.publishedAt)) / 86400000);
 
@@ -86,12 +92,20 @@ for (const region of REGIONS) {
 charts.global = [...score.entries()].sort((a, b) => b[1] - a[1]).slice(0, PER_CHART).map(([id]) => clean(byId.get(id)));
 
 // Regional: India's trending music chart + the fastest-growing new songs per language.
-const QUERIES = { tamil: ["tamil song", "ta"], telugu: ["telugu song", "te"], malayalam: ["malayalam song", "ml"], kannada: ["kannada song", "kn"], hindi: ["hindi song", "hi"] };
+const QUERIES = {
+  tamil: [["tamil song", "tamil movie song"], "ta"], telugu: [["telugu song", "telugu movie song"], "te"],
+  malayalam: [["malayalam song", "malayalam movie song"], "ml"], kannada: [["kannada song", "kannada movie song"], "kn"],
+  hindi: [["hindi song", "bollywood song"], "hi"],
+};
 const india = (await trending("IN")).filter(playable);
-for (const [lang, [q, code]] of Object.entries(QUERIES)) {
-  const ids = await search(q, code);
+for (const [lang, [qs, code]] of Object.entries(QUERIES)) {
+  const ids = [...new Set((await Promise.all(qs.map(q => search(q, code)))).flat())];
   const pool = new Map();
-  for (const v of await details(ids)) if (playable(v) && langOf(v) === lang) pool.set(v.id, v);
+  for (const v of await details(ids)) {
+    if (!playable(v) || langOf(v) !== lang || (+v.statistics?.viewCount || 0) < MIN_VIEWS) continue;
+    if (lang === "hindi" && BHOJPURI.test(v.snippet.title + " " + v.snippet.channelTitle)) continue;
+    pool.set(v.id, v);
+  }
   for (const v of india) if (langOf(v) === lang) pool.set(v.id, v);
   charts[lang] = [...pool.values()].sort((a, b) => velocity(b) - velocity(a)).slice(0, PER_CHART).map(clean);
 }
