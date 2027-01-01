@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-31T01:20:18.430Z",
+ "updated": "2027-01-01T01:28:20.126Z",
  "charts": {
   "global": [
-   {
-    "id": "vpx3xSFXfSo",
-    "t": "Burn This Shit Down (from GTAVI: The Album)",
-    "a": "Travis Scott",
-    "f": "Burn This Shit Down ( GTAVI: The Album)",
-    "views": 15250302,
-    "pub": "2026-12-23T20:00:07Z"
-   },
    {
     "id": "Vf-WdBjPmnw",
     "t": "Danza Kuduro Remix",
     "a": "Don Omar",
     "f": "",
-    "views": 4898877,
+    "views": 6515840,
     "pub": "2026-12-06T15:00:24Z"
+   },
+   {
+    "id": "vpx3xSFXfSo",
+    "t": "Burn This Shit Down (from GTAVI: The Album)",
+    "a": "Travis Scott",
+    "f": "Burn This Shit Down ( GTAVI: The Album)",
+    "views": 16305465,
+    "pub": "2026-12-23T20:00:07Z"
    },
    {
     "id": "OZsEX6C9djo",
     "t": "O.M",
     "a": "Divo Music",
     "f": "",
-    "views": 25420641,
+    "views": 28725669,
     "pub": "2026-12-22T09:30:38Z"
    },
    {
@@ -31,143 +31,140 @@
     "t": "Daddy Cool (KING Version) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arij…",
     "a": "T-Series",
     "f": "",
-    "views": 5406229,
+    "views": 6957346,
     "pub": "2026-12-26T12:51:57Z"
-   },
-   {
-    "id": "78iVnV4HU9Y",
-    "t": "Straight Up Karan Aujla",
-    "a": "Karan Aujla",
-    "f": "",
-    "views": 33967635,
-    "pub": "2026-12-16T12:31:16Z"
-   },
-   {
-    "id": "113i_R6bmzM",
-    "t": "KING: Tu Mil Jaaye |Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed S…",
-    "a": "T-Series",
-    "f": "",
-    "views": 7800039,
-    "pub": "2026-12-26T08:27:32Z",
-    "m": "up"
    },
    {
     "id": "ARDLTNsiwf0",
     "t": "SLICK Afro Remix (with Rema)",
     "a": "Victony",
     "f": "",
-    "views": 3551611,
-    "pub": "2026-12-24T19:00:39Z",
-    "m": "up"
+    "views": 4385626,
+    "pub": "2026-12-24T19:00:39Z"
    },
    {
-    "id": "HsJEpOH20SU",
-    "t": "O Holy Night 🎄",
-    "a": "Gaelic Whispers",
+    "id": "113i_R6bmzM",
+    "t": "KING: Tu Mil Jaaye |Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed S…",
+    "a": "T-Series",
     "f": "",
-    "views": 5313254,
-    "pub": "2026-12-14T09:17:58Z"
+    "views": 9814281,
+    "pub": "2026-12-26T08:27:32Z"
    },
    {
-    "id": "BACYGuQjvNQ",
-    "t": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)",
-    "a": "ILLIT",
+    "id": "78iVnV4HU9Y",
+    "t": "Straight Up Karan Aujla",
+    "a": "Karan Aujla",
     "f": "",
-    "views": 6820261,
-    "pub": "2026-12-27T14:30:01Z",
-    "m": "up"
+    "views": 35370480,
+    "pub": "2026-12-16T12:31:16Z"
    },
    {
     "id": "4kdaKZnRtLQ",
     "t": "Low ft. Travis Scott",
     "a": "SZA",
     "f": "",
-    "views": 1981532,
-    "pub": "2026-12-29T17:00:01Z",
-    "m": "new"
+    "views": 2731101,
+    "pub": "2026-12-29T17:00:01Z"
    },
    {
     "id": "urFJuZwMqwc",
     "t": "Chapa Chapa Chung Chung (Healthy Ice Cream Part 2)",
     "a": "MoMoral - Nursery Rhymes",
     "f": "",
-    "views": 3078210,
-    "pub": "2026-12-27T05:41:35Z",
-    "m": "up"
+    "views": 4020241,
+    "pub": "2026-12-27T05:41:35Z"
    },
    {
     "id": "r39o2_VWbNY",
     "t": "Anuel AA",
     "a": "Anuel AA",
     "f": "",
-    "views": 5579059,
-    "pub": "2026-12-29T00:07:19Z",
-    "m": "up"
+    "views": 10993891,
+    "pub": "2026-12-29T00:07:19Z"
+   },
+   {
+    "id": "BACYGuQjvNQ",
+    "t": "ILLIT (아일릿) '체포하겠어 (You’re Under Arrest)",
+    "a": "ILLIT",
+    "f": "",
+    "views": 7989007,
+    "pub": "2026-12-27T14:30:01Z"
+   },
+   {
+    "id": "HsJEpOH20SU",
+    "t": "O Holy Night 🎄",
+    "a": "Gaelic Whispers",
+    "f": "",
+    "views": 5416477,
+    "pub": "2026-12-14T09:17:58Z"
    },
    {
     "id": "aS5KnnQosKY",
     "t": "SIETE",
     "a": "Clave Especial",
     "f": "",
-    "views": 8284662,
+    "views": 9944556,
     "pub": "2026-12-22T00:31:24Z"
-   },
-   {
-    "id": "9ELW3-dMBUM",
-    "t": "6ixmuss",
-    "a": "Malie Donn, Squash",
-    "f": "",
-    "views": 2306136,
-    "pub": "2026-12-25T20:18:31Z"
    },
    {
     "id": "ApH9BhXaJrk",
     "t": "Feel Alright",
     "a": "Rema & Wizkid",
     "f": "",
-    "views": 2287426,
+    "views": 2577534,
     "pub": "2026-12-26T15:00:09Z"
-   },
-   {
-    "id": "HWVF5TjFNVY",
-    "t": "Feliz Navidad (Letra/ )",
-    "a": "José Feliciano",
-    "f": "",
-    "views": 4805788,
-    "pub": "2026-12-12T14:00:13Z"
    },
    {
     "id": "bjgcPUIGkes",
     "t": "Eja el Leil (2026) / الشامي",
     "a": "Al Shami",
     "f": "",
-    "views": 22815918,
+    "views": 25159933,
     "pub": "2026-12-15T15:00:08Z"
    },
    {
-    "id": "RaxaMp9rBS0",
-    "t": "BANGAARU RAVANAMMA",
-    "a": "Zee Music South",
+    "id": "9ELW3-dMBUM",
+    "t": "6ixmuss",
+    "a": "Malie Donn, Squash",
     "f": "",
-    "views": 9233640,
-    "pub": "2026-12-29T16:47:05Z",
+    "views": 2670196,
+    "pub": "2026-12-25T20:18:31Z"
+   },
+   {
+    "id": "YAlewspZ9q4",
+    "t": "Que Se Mueran (Letra/ ) (432Hz)",
+    "a": "Romeo Santos",
+    "f": "",
+    "views": 1467803,
+    "pub": "2026-12-29T16:30:36Z",
     "m": "new"
    },
    {
-    "id": "14QdQHHc7B0",
-    "t": "O Holy Night",
-    "a": "Cozy Magic",
+    "id": "214_iL5BQrI",
+    "t": "Luxury Cheema Y",
+    "a": "Brown Town Music",
     "f": "",
-    "views": 1808743,
-    "pub": "2026-11-27T12:00:24Z"
+    "views": 38011583,
+    "pub": "2026-12-12T03:34:16Z",
+    "m": "new"
    },
    {
-    "id": "xwPgWT-bgLE",
-    "t": "Happier",
-    "a": "Marshmello",
+    "id": "eHeZ354hKsE",
+    "t": "SUZUKI (FROM GTAVI: THE ALBUM)",
+    "a": "FUERZA REGIDA",
+    "f": "SUZUKI ( GTAVI: THE ALBUM)",
+    "views": 25763024,
+    "pub": "2026-12-17T01:00:08Z",
+    "m": "new"
+   },
+   {
+    "id": "m5DY9Ba0vso",
+    "t": "911",
+    "a": "Boo-Yaa T.R.I.B.E.",
     "f": "",
-    "views": 2237031,
-    "pub": "2026-12-22T09:08:59Z"
+    "views": 152494,
+    "pub": "2026-12-30T10:00:35Z",
+    "m": "new"
    }
   ],
   "tamil": [
@@ -176,7 +173,7 @@
     "t": "O.M",
     "a": "Divo Music",
     "f": "",
-    "views": 25420641,
+    "views": 28725669,
     "pub": "2026-12-22T09:30:38Z"
    },
    {
@@ -184,31 +181,15 @@
     "t": "Theeraadhey",
     "a": "Zee Music South",
     "f": "",
-    "views": 10676165,
+    "views": 11939474,
     "pub": "2026-12-25T12:34:02Z"
-   },
-   {
-    "id": "srSGDJOz4BM",
-    "t": "Alaakaa Loova",
-    "a": "Divo Music",
-    "f": "",
-    "views": 39334403,
-    "pub": "2026-12-01T13:30:39Z"
-   },
-   {
-    "id": "x_gMjS-JiJ0",
-    "t": "Aasa Aththaan",
-    "a": "Think Music India",
-    "f": "",
-    "views": 17865758,
-    "pub": "2026-12-01T11:31:16Z"
    },
    {
     "id": "r7wqpSN49dY",
     "t": "Cuckoo",
     "a": "Sony Music South",
     "f": "",
-    "views": 4519327,
+    "views": 4600588,
     "pub": "2026-12-23T11:34:03Z"
    },
    {
@@ -216,7 +197,7 @@
     "t": "Rise Song",
     "a": "Zee Music South",
     "f": "",
-    "views": 4606219,
+    "views": 4613188,
     "pub": "2026-12-23T05:30:32Z"
    },
    {
@@ -224,7 +205,7 @@
     "t": "Love Birds",
     "a": "Saregama Tamil",
     "f": "",
-    "views": 10773680,
+    "views": 10893802,
     "pub": "2026-12-10T10:28:14Z"
    },
    {
@@ -232,7 +213,7 @@
     "t": "Raaja Raaja",
     "a": "Sony Music South",
     "f": "",
-    "views": 5644884,
+    "views": 5716692,
     "pub": "2026-12-18T12:30:13Z"
    },
    {
@@ -240,64 +221,100 @@
     "t": "O.M",
     "a": "Divo Music",
     "f": "",
-    "views": 9030280,
+    "views": 9405854,
     "pub": "2026-12-09T12:30:22Z"
    },
    {
-    "id": "oGMIb7w-eOo",
-    "t": "Alaakaa Loova",
-    "a": "Divo Music",
+    "id": "oLxLawfWlWI",
+    "t": "Thaniyana Neram (Thangamey)",
+    "a": "Saregama Tamil",
     "f": "",
-    "views": 11520052,
-    "pub": "2026-12-01T13:30:05Z"
+    "views": 1567725,
+    "pub": "2026-12-28T05:28:07Z",
+    "m": "new"
    },
    {
-    "id": "6BbMethJZKo",
-    "t": "Mayile",
-    "a": "Lahari Music",
+    "id": "poYl_zuA1vg",
+    "t": "Aasa Rail",
+    "a": "Think Music India",
     "f": "",
-    "views": 8339646,
-    "pub": "2026-12-02T11:30:00Z"
+    "views": 3225432,
+    "pub": "2026-12-23T15:08:23Z",
+    "m": "new"
+   },
+   {
+    "id": "VY2XBHeuxBc",
+    "t": "Thaniyana Neram",
+    "a": "Saregama Tamil",
+    "f": "",
+    "views": 2130791,
+    "pub": "2026-12-25T04:30:38Z",
+    "m": "new"
    },
    {
     "id": "HPC2jLnNR1c",
     "t": "Asku Laska",
     "a": "Gemini Audio",
     "f": "",
-    "views": 7642715,
+    "views": 7917353,
     "pub": "2026-12-04T12:30:07Z"
+   },
+   {
+    "id": "6BbMethJZKo",
+    "t": "Mayile",
+    "a": "Lahari Music",
+    "f": "",
+    "views": 8389191,
+    "pub": "2026-12-02T11:30:00Z"
    },
    {
     "id": "7C6V0Eo6DrY",
     "t": "Unakke Nizhalaanen",
     "a": "Sony Music South",
     "f": "",
-    "views": 4398437,
+    "views": 4660312,
     "pub": "2026-12-10T12:30:14Z"
-   },
-   {
-    "id": "xhuikWsyuIs",
-    "t": "Minmini Poo",
-    "a": "Think Music India",
-    "f": "",
-    "views": 2224908,
-    "pub": "2026-12-18T11:30:09Z",
-    "m": "new"
    },
    {
     "id": "7eamY1a0BnU",
     "t": "Rajan Vagaiyaraa Title Announcement",
     "a": "Sony Music South",
     "f": "",
-    "views": 4732581,
+    "views": 4741298,
     "pub": "2026-12-03T11:10:07Z"
+   },
+   {
+    "id": "xhuikWsyuIs",
+    "t": "Minmini Poo",
+    "a": "Think Music India",
+    "f": "",
+    "views": 2237215,
+    "pub": "2026-12-18T11:30:09Z"
+   },
+   {
+    "id": "C3toFCY8B3I",
+    "t": "Aasamalli",
+    "a": "Sony Music South",
+    "f": "",
+    "views": 1836231,
+    "pub": "2026-12-18T06:30:15Z",
+    "m": "new"
+   },
+   {
+    "id": "TdMUw9-ujzo",
+    "t": "Vaada Karuppa",
+    "a": "Think Music India",
+    "f": "",
+    "views": 1959965,
+    "pub": "2026-12-15T11:30:09Z",
+    "m": "new"
    },
    {
     "id": "4rNQ0whSVBc",
     "t": "Adipene Lip to Lipuuu",
     "a": "Think Music India",
     "f": "",
-    "views": 2057257,
+    "views": 2069252,
     "pub": "2026-12-14T12:30:03Z"
    },
    {
@@ -305,7 +322,7 @@
     "t": "Marana Comeback",
     "a": "Think Music India",
     "f": "",
-    "views": 3111927,
+    "views": 3121182,
     "pub": "2026-12-03T12:30:04Z"
    },
    {
@@ -313,25 +330,8 @@
     "t": "Kangal Irandal /",
     "a": "Sony Music South",
     "f": "",
-    "views": 2754237,
+    "views": 2854803,
     "pub": "2026-12-05T14:30:02Z"
-   },
-   {
-    "id": "sZkuPmQ4kVU",
-    "t": "Veezha Veera",
-    "a": "Divo Music",
-    "f": "",
-    "views": 2866266,
-    "pub": "2026-12-02T13:30:29Z"
-   },
-   {
-    "id": "lgqlPWcLYCM",
-    "t": "Maayangal Saathiyam",
-    "a": "Sony Music South",
-    "f": "",
-    "views": 2389794,
-    "pub": "2026-12-02T11:30:26Z",
-    "m": "new"
    }
   ],
   "telugu": [
@@ -340,40 +340,39 @@
     "t": "BANGAARU RAVANAMMA",
     "a": "Zee Music South",
     "f": "",
-    "views": 9233640,
-    "pub": "2026-12-29T16:47:05Z",
-    "m": "new"
+    "views": 16729484,
+    "pub": "2026-12-29T16:47:05Z"
    },
    {
     "id": "W45pVour10c",
     "t": "Andama Chandama",
     "a": "Zee Music South",
     "f": "",
-    "views": 20511169,
+    "views": 22542625,
     "pub": "2026-12-23T07:15:05Z"
-   },
-   {
-    "id": "5vsZZuXE0rE",
-    "t": "Nee Chirunavvu Song",
-    "a": "T-Series Telugu",
-    "f": "",
-    "views": 7273222,
-    "pub": "2026-12-27T05:29:10Z"
    },
    {
     "id": "NuLeLRM9LMw",
     "t": "Raghukula Tilaka",
     "a": "Saregama Telugu",
     "f": "",
-    "views": 19953376,
+    "views": 22035490,
     "pub": "2026-12-20T04:33:09Z"
+   },
+   {
+    "id": "5vsZZuXE0rE",
+    "t": "Nee Chirunavvu Song",
+    "a": "T-Series Telugu",
+    "f": "",
+    "views": 8745841,
+    "pub": "2026-12-27T05:29:10Z"
    },
    {
     "id": "sHmiwxtzFCA",
     "t": "Shivametthara Jangama",
     "a": "Zee Music South",
     "f": "",
-    "views": 20329255,
+    "views": 20398397,
     "pub": "2026-12-19T14:11:07Z"
    },
    {
@@ -381,7 +380,7 @@
     "t": "Bro life",
     "a": "Zee Music South",
     "f": "",
-    "views": 26429386,
+    "views": 26551585,
     "pub": "2026-12-14T10:35:03Z"
    },
    {
@@ -389,7 +388,7 @@
     "t": "FOMO",
     "a": "Zee Music South",
     "f": "",
-    "views": 26662486,
+    "views": 26849934,
     "pub": "2026-12-10T11:34:24Z"
    },
    {
@@ -397,7 +396,7 @@
     "t": "THE SOUL OF YELLAMMA",
     "a": "T-Series Telugu",
     "f": "",
-    "views": 11194057,
+    "views": 11706896,
     "pub": "2026-12-21T15:13:00Z"
    },
    {
@@ -405,7 +404,7 @@
     "t": "Rise Song",
     "a": "Zee Music South",
     "f": "",
-    "views": 5247242,
+    "views": 5258365,
     "pub": "2026-12-23T05:30:08Z"
    },
    {
@@ -413,7 +412,7 @@
     "t": "Ruku Ruku Rukmini",
     "a": "Saregama Telugu",
     "f": "",
-    "views": 10699156,
+    "views": 11277331,
     "pub": "2026-12-12T11:30:42Z"
    },
    {
@@ -421,23 +420,24 @@
     "t": "Pichhi Premalo",
     "a": "Saregama Telugu",
     "f": "",
-    "views": 7317441,
+    "views": 7542343,
     "pub": "2026-12-09T13:00:13Z"
    },
    {
-    "id": "VKgT75Kez4U",
-    "t": "Neeli Neeli Kondallo Ayyappa Swamy Song",
-    "a": "iDream Original Music",
+    "id": "Cq0kTwPeZXM",
+    "t": "Andhala Nakokka Bangulunnadhe",
+    "a": "VV FOLKS",
     "f": "",
-    "views": 8078029,
-    "pub": "2026-12-01T15:52:31Z"
+    "views": 2525983,
+    "pub": "2026-12-24T03:00:40Z",
+    "m": "new"
    },
    {
     "id": "EvHuohxs5hM",
     "t": "MAHESHU TRENDING FOLK SONG 2026",
     "a": "E96TV FOLK",
     "f": "",
-    "views": 4333546,
+    "views": 4496856,
     "pub": "2026-12-07T03:45:10Z"
    },
    {
@@ -445,7 +445,7 @@
     "t": "Kanula Komma",
     "a": "Lahari Music",
     "f": "",
-    "views": 3072394,
+    "views": 3158757,
     "pub": "2026-12-10T13:00:08Z"
    },
    {
@@ -453,7 +453,7 @@
     "t": "Full Video: Chitti Chitti Cheema",
     "a": "T-Series Telugu",
     "f": "",
-    "views": 3670756,
+    "views": 3768874,
     "pub": "2026-12-03T14:00:08Z"
    },
    {
@@ -461,7 +461,7 @@
     "t": "VEERA MANIKANTUDU",
     "a": "SRI SAI TUNES",
     "f": "",
-    "views": 2394699,
+    "views": 2469549,
     "pub": "2026-12-11T02:45:31Z"
    },
    {
@@ -469,16 +469,8 @@
     "t": "RATHA RASINA BRAHMADEVA FOLK SONG 2026",
     "a": "KOMALI OFFICIAL",
     "f": "",
-    "views": 2375069,
+    "views": 2427116,
     "pub": "2026-12-05T10:30:09Z"
-   },
-   {
-    "id": "a8OKVQYYovg",
-    "t": "Manishi Unnappudu Mataladavu Telugu Folk Song",
-    "a": "శ్రీ కృష్ణ దాస సాహిత్య రచనలు (Krishna Das)",
-    "f": "",
-    "views": 1992466,
-    "pub": "2026-12-01T14:59:04Z"
    }
   ],
   "malayalam": [
@@ -487,7 +479,7 @@
     "t": "Nenchaadiye",
     "a": "Divo Music",
     "f": "",
-    "views": 4085907,
+    "views": 4393371,
     "pub": "2026-12-15T11:30:32Z"
    },
    {
@@ -495,7 +487,7 @@
     "t": "Ullukulle",
     "a": "Divo Music",
     "f": "",
-    "views": 1693233,
+    "views": 1715275,
     "pub": "2026-12-21T13:06:11Z"
    },
    {
@@ -503,7 +495,7 @@
     "t": "Manasile",
     "a": "Divo Music",
     "f": "",
-    "views": 1064678,
+    "views": 1065725,
     "pub": "2026-12-23T11:30:03Z"
    },
    {
@@ -511,7 +503,7 @@
     "t": "Neelaakashappattum Chutti",
     "a": "Panorama Music South",
     "f": "",
-    "views": 2384940,
+    "views": 2387387,
     "pub": "2026-12-09T11:31:36Z"
    },
    {
@@ -519,7 +511,7 @@
     "t": "Chirakukale",
     "a": "Sony Music Malayalam",
     "f": "",
-    "views": 1773068,
+    "views": 1784421,
     "pub": "2026-12-13T10:30:08Z"
    },
    {
@@ -527,7 +519,7 @@
     "t": "Neelathaamara Anuraaga Vilochananayi",
     "a": "Malayalam Gramaphone Music",
     "f": "",
-    "views": 2697565,
+    "views": 2738296,
     "pub": "2026-12-02T13:00:18Z"
    },
    {
@@ -535,15 +527,24 @@
     "t": "Hidden Gem",
     "a": "Sony Music Malayalam",
     "f": "",
-    "views": 1549701,
+    "views": 1554317,
     "pub": "2026-12-11T11:30:07Z"
+   },
+   {
+    "id": "yCKEAqA-upo",
+    "t": "Swargathaaramathil",
+    "a": "Divo Music",
+    "f": "",
+    "views": 1158926,
+    "pub": "2026-12-14T12:00:12Z",
+    "m": "new"
    },
    {
     "id": "vLSgyvXcUQM",
     "t": "KALYANI ❤️",
     "a": "Studio Verses ",
     "f": "",
-    "views": 902715,
+    "views": 908840,
     "pub": "2026-12-02T13:32:26Z"
    }
   ],
@@ -553,7 +554,7 @@
     "t": "ಒಂದ ಕಾಲ ನಂದ ಜೈಲಿನ ಒಳಗ",
     "a": "MRSU MUSIC",
     "f": "",
-    "views": 2406494,
+    "views": 2599415,
     "pub": "2026-12-19T02:48:17Z"
    },
    {
@@ -561,7 +562,7 @@
     "t": "ಬಾರ ಹೋಗುನು ದಾಂಡೇಲಿ ಕಡಿಗಿ",
     "a": "Singer Sangeeta Bijapur",
     "f": "",
-    "views": 2136999,
+    "views": 2237089,
     "pub": "2026-12-12T12:30:15Z"
    },
    {
@@ -569,16 +570,15 @@
     "t": "Nanna Taliyaaga Bari Ninda Jaathri",
     "a": "Mallu Jamkhandi",
     "f": "",
-    "views": 841284,
-    "pub": "2026-12-18T12:31:13Z",
-    "m": "new"
+    "views": 861490,
+    "pub": "2026-12-18T12:31:13Z"
    },
    {
     "id": "EUoJ0W1RqN0",
     "t": "ನೋಡಿ ಹ್ವಾದಿ ಗಾಂಧಿ ನೋಟ",
     "a": "Mallu Muddebihal Singer ",
     "f": "",
-    "views": 1083026,
+    "views": 1108517,
     "pub": "2026-12-11T11:14:09Z"
    },
    {
@@ -586,16 +586,15 @@
     "t": "ಗೌರ್ಮೆಂಟು ಬಸ್ಸಲ್ಲಿ",
     "a": "R2 Music",
     "f": "ರಾಮನ ಬಯೋಗ್ರಫಿ  Tribute",
-    "views": 595241,
-    "pub": "2026-12-16T14:30:05Z",
-    "m": "new"
+    "views": 655348,
+    "pub": "2026-12-16T14:30:05Z"
    },
    {
     "id": "QrPjvgichVQ",
     "t": "Chanda Nee Song |Samudra Manthana |Yashvanth Kumar |Sachin Shetty |…",
     "a": "Rishab Shetty Films",
     "f": "",
-    "views": 562406,
+    "views": 563201,
     "pub": "2026-12-16T12:30:31Z"
    },
    {
@@ -603,7 +602,7 @@
     "t": "ರಾಧಾ ರಾಧಾ ಜಾನಪದ ಸಾಂಗ್",
     "a": "👑Abhi💪",
     "f": "",
-    "views": 943629,
+    "views": 951878,
     "pub": "2026-12-03T16:23:29Z"
    },
    {
@@ -611,27 +610,43 @@
     "t": "🔥 ನನ್ನ ಮಾಡ್ಯಾಳ ರಿಜೆಕ್ಟ್ 😭💔| Nanna Madyala Reject",
     "a": "Dj Beeru ",
     "f": "",
-    "views": 573937,
-    "pub": "2026-12-12T02:45:33Z",
-    "m": "new"
+    "views": 607025,
+    "pub": "2026-12-12T02:45:33Z"
    },
    {
     "id": "Jgix-yDYNDU",
     "t": "ನಿನ್ನ ನೆನಪ ಹೊತ್ತ ಮುನುಗಾನ ❤️",
     "a": "Shivu Hugar Singer",
     "f": "",
-    "views": 567253,
-    "pub": "2026-12-04T11:30:06Z",
-    "m": "new"
+    "views": 577678,
+    "pub": "2026-12-04T11:30:06Z"
    }
   ],
   "hindi": [
+   {
+    "id": "Tc_PEJWuqr0",
+    "t": "Golmaal 5: Rehja Re 2.0 (Song)",
+    "a": "T-Series",
+    "f": "",
+    "views": 16633021,
+    "pub": "2026-12-30T12:30:06Z",
+    "m": "new"
+   },
+   {
+    "id": "2GHoD2XIyQs",
+    "t": "Golmaal 5: Satya Hai (Song)",
+    "a": "T-Series",
+    "f": "",
+    "views": 22133332,
+    "pub": "2026-12-25T05:30:16Z",
+    "m": "new"
+   },
    {
     "id": "WFm8tV0euzA",
     "t": "O SAJNA : Prince Narula",
     "a": "T-Series",
     "f": "",
-    "views": 54945053,
+    "views": 55221685,
     "pub": "2026-12-11T08:37:12Z"
    },
    {
@@ -639,7 +654,7 @@
     "t": "Golmaal 5 (Title Track)",
     "a": "T-Series",
     "f": "",
-    "views": 23703448,
+    "views": 24263383,
     "pub": "2026-12-22T05:30:15Z"
    },
    {
@@ -647,15 +662,24 @@
     "t": "Vailiyaan de Sardaar (From \"Avengers: Doomsday\"/Hindi Single Versio…",
     "a": "MarvelMusic",
     "f": "",
-    "views": 44363986,
+    "views": 44828810,
     "pub": "2026-12-11T05:30:14Z"
+   },
+   {
+    "id": "3O8krIm-qNg",
+    "t": "फिर से नहाए के परी",
+    "a": "Yashi Films",
+    "f": "",
+    "views": 4024200,
+    "pub": "2026-12-30T01:15:18Z",
+    "m": "new"
    },
    {
     "id": "113i_R6bmzM",
     "t": "KING: Tu Mil Jaaye |Shah Rukh Khan,Deepika|Sachin-Jigar,Arijit,Ed S…",
     "a": "T-Series",
     "f": "",
-    "views": 7800039,
+    "views": 9814281,
     "pub": "2026-12-26T08:27:32Z"
    },
    {
@@ -663,95 +687,80 @@
     "t": "Gabbar Singh",
     "a": "Tips Official",
     "f": "",
-    "views": 22834114,
+    "views": 23028259,
     "pub": "2026-12-16T09:10:02Z"
-   },
-   {
-    "id": "3ZiIDp7GfUE",
-    "t": "लसरलS राजा जी",
-    "a": "Araddhya Music Zone",
-    "f": "",
-    "views": 10252283,
-    "pub": "2026-12-23T01:00:25Z"
    },
    {
     "id": "unrCOPsPP7E",
     "t": "Daddy Cool (KING Version) |Shah Rukh Khan,Kareena|Sachin-Jigar,Arij…",
     "a": "T-Series",
     "f": "",
-    "views": 5406229,
+    "views": 6957346,
     "pub": "2026-12-26T12:51:57Z"
    },
    {
-    "id": "gLlA2EovYDg",
-    "t": "Dil Ka Kya Kare 2.0",
-    "a": "Tips Official",
+    "id": "3ZiIDp7GfUE",
+    "t": "लसरलS राजा जी",
+    "a": "Araddhya Music Zone",
     "f": "",
-    "views": 34802257,
-    "pub": "2026-12-01T05:41:01Z"
-   },
-   {
-    "id": "I2-d9wjlNu4",
-    "t": "EETHA",
-    "a": "Universal Music India",
-    "f": "",
-    "views": 33958884,
-    "pub": "2026-12-01T06:30:03Z"
-   },
-   {
-    "id": "t9S8MH3PVCE",
-    "t": "Jaan Hai Tu Meri (Title Track) Vedang Raina",
-    "a": "Universal Music India",
-    "f": "",
-    "views": 14048830,
-    "pub": "2026-12-18T12:33:40Z"
+    "views": 10856928,
+    "pub": "2026-12-23T01:00:25Z"
    },
    {
     "id": "0ULFtirfkqY",
     "t": "Power Star Singh",
     "a": "Aadishakti Films",
     "f": "",
-    "views": 3836560,
+    "views": 4372646,
     "pub": "2026-12-27T01:09:57Z"
    },
    {
-    "id": "zk1kruCMf_o",
-    "t": "ए पहुना",
-    "a": "Khesari Music World",
+    "id": "A4ZOi997IwU",
+    "t": "Tuu",
+    "a": "Harrdy Sandhu",
     "f": "",
-    "views": 7754426,
-    "pub": "2026-12-22T01:00:10Z"
+    "views": 19616219,
+    "pub": "2026-12-09T09:30:07Z",
+    "m": "new"
    },
    {
     "id": "0fiyxl-rGGo",
     "t": "बेच के राइफल खरीदबै",
     "a": "Chanda Raj Official",
     "f": "",
-    "views": 2849707,
+    "views": 3994915,
     "pub": "2026-12-27T10:30:06Z"
+   },
+   {
+    "id": "zk1kruCMf_o",
+    "t": "ए पहुना",
+    "a": "Khesari Music World",
+    "f": "",
+    "views": 8429597,
+    "pub": "2026-12-22T01:00:10Z"
    },
    {
     "id": "XFG9xjrq4EE",
     "t": "EETHA: Tu Hai Maya Shreya Ghoshal, Ajay-Atul",
     "a": "Universal Music India",
     "f": "",
-    "views": 10135058,
+    "views": 10710199,
     "pub": "2026-12-17T05:30:11Z"
    },
    {
-    "id": "5QPfMDUlPn4",
-    "t": "जादे घमंड बा जे तोरा जवानी में Yadav",
-    "a": "Wave Music",
+    "id": "L-9K7un5l-4",
+    "t": "अंगूरी में पेनहले बानी",
+    "a": "Pramod Premi Entertainment",
     "f": "",
-    "views": 12514620,
-    "pub": "2026-12-12T01:30:10Z"
+    "views": 2639826,
+    "pub": "2026-12-28T01:30:06Z"
    },
    {
     "id": "oP6HMRWk7io",
     "t": "बियर के बोतल",
     "a": "Khesari Music World",
     "f": "",
-    "views": 3282974,
+    "views": 3965472,
     "pub": "2026-12-26T01:00:32Z"
    },
    {
@@ -759,23 +768,15 @@
     "t": "New Year Special",
     "a": "Raushan Rohi Entertainment",
     "f": "",
-    "views": 4103697,
+    "views": 4744717,
     "pub": "2026-12-24T11:31:07Z"
-   },
-   {
-    "id": "L-9K7un5l-4",
-    "t": "अंगूरी में पेनहले बानी",
-    "a": "Pramod Premi Entertainment",
-    "f": "",
-    "views": 1864421,
-    "pub": "2026-12-28T01:30:06Z"
    },
    {
     "id": "PKZV_laVc2o",
     "t": "Dil Ke Theatre Meinn",
     "a": "Himesh Reshammiya Melodies",
     "f": "",
-    "views": 17929624,
+    "views": 17975095,
     "pub": "2026-12-02T05:41:13Z"
    },
    {
@@ -783,9 +784,8 @@
     "t": "Tumhe Apna Banane Ki Kasam ❤️",
     "a": "RETRO JHANKAR",
     "f": "",
-    "views": 4340305,
-    "pub": "2026-12-22T11:30:40Z",
-    "m": "new"
+    "views": 4657181,
+    "pub": "2026-12-22T11:30:40Z"
    }
   ]
  }
